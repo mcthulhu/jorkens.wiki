@@ -13,6 +13,7 @@ Welcome to the Jorkens wiki!
 * include context when adding a new word to the glossary (automatically extend the selection to get the complete sentence)
 * add theme support
 * need to find a better way to track each book's current reading location, especially when switching books; a database might be more scalable than localStorage
+* need to debounce selection so glossary lookup isn't triggered repeatedly while moving the mouse
 
 # Tips
 
