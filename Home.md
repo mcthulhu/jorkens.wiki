@@ -28,7 +28,7 @@ Welcome to the Jorkens wiki!
 
 # Future goals and planned features (this list will probably grow)
 
-* add search and annotation support
+* add search and annotation support (work on support for highlights and annotations is in progress - these are currently being stored in the database, but not retrieved and applied in the GUI yet)
 * support additional ebook formats, possibly by first converting them to epubs
 * an unobtrusive audio player to play audiobooks from .mp3 files or YouTube while reading
 * an appropriate parallel-text presentation generated from two versions of the same book in different languages
