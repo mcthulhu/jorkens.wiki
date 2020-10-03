@@ -26,11 +26,11 @@ Welcome to the Jorkens wiki!
 * Jorkens sets the current foreign language (which determines the dictionary menus available, etc.) automatically from the language code in the book. If that code is incorrect, which may be the case from Calibre conversions, etc., then there is an option under the Tools menu to force the current working language to another one. This might also be useful if you want to import a dictionary or TMX file in another language without leaving your current book; you can change the language temporarily and then change it back. 
 * A word frequency list generated from the book now takes into account stopwords and lemmatization, so the top word for a Spanish book, for example, is likely to be "ser." 
 * Highlights and annotations are now working; see Tools/Mark passage. These highlights should be restored the next time the same book is loaded. Click on a highlight to see the text of an attached note. For the time being, only yellow highlights are enabled. The database entries containing saved passages will later be used as bookmarks. 
+* Jorkens now supports additional ebook formats, by converting them to .epub first and then opening them. This requires that Calibre and its ebook-convert.exe tool are installed. 
 
 # Future goals and planned features (this list will probably grow)
 
 * add search support 
-* support additional ebook formats, possibly by first converting them to epubs
 * an unobtrusive audio player to play audiobooks from .mp3 files or YouTube while reading
 * an appropriate parallel-text presentation generated from two versions of the same book in different languages
 * text segmentation into sentences, and TF/IDF weighting of words and multiword ngrams, to support key word and phrase extraction
