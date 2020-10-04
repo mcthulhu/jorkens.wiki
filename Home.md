@@ -9,9 +9,8 @@ Welcome to the Jorkens wiki!
 * allow filtering search results and the library view with tags
 * add a tool bar with icons, and add a lot more keyboard shortcuts
 * adding a clock timer to measure time spent reading
-* include context when adding a new word to the glossary (automatically extend the selection to get the complete sentence)
 * need to find a better way to track each book's current reading location, especially when switching books; a database might be more scalable than localStorage
-* need to debounce selection so glossary lookup isn't triggered repeatedly while moving the mouse
+
 
 # Tips
 
@@ -27,11 +26,11 @@ Welcome to the Jorkens wiki!
 * A word frequency list generated from the book now takes into account stopwords and lemmatization, so the top word for a Spanish book, for example, is likely to be "ser." 
 * Highlights and annotations are now working; see Tools/Mark passage. These highlights should be restored the next time the same book is loaded. Click on a highlight to see the text of an attached note. For the time being, only yellow highlights are enabled. The database entries containing saved passages will later be used as bookmarks. 
 * Jorkens now supports additional ebook formats, by converting them to .epub first and then opening them. This requires that Calibre and its ebook-convert.exe tool are installed. 
+* An audio player using wavesurfer.js has been added to support listening to audiobooks from local audio files while reading. The audio formats used in the file picker are .mp3, .wav, and .ogg. 
 
 # Future goals and planned features (this list will probably grow)
 
 * add search support 
-* an unobtrusive audio player to play audiobooks from .mp3 files or YouTube while reading
 * an appropriate parallel-text presentation generated from two versions of the same book in different languages
 * text segmentation into sentences, and TF/IDF weighting of words and multiword ngrams, to support key word and phrase extraction
 * add a database to track time, reading speed, number of words looked up per page (for example), and any other statistics that could help measure improvement over time, with appropriate graphs
