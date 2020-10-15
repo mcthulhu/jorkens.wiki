@@ -30,7 +30,6 @@ Welcome to the Jorkens wiki!
 
 # Future goals and planned features (this list will probably grow)
 
-* add search support 
 * an appropriate parallel-text presentation generated from two versions of the same book in different languages
 * text segmentation into sentences, and TF/IDF weighting of words and multiword ngrams, to support key word and phrase extraction
 * add a database to track time, reading speed, number of words looked up per page (for example), and any other statistics that could help measure improvement over time, with appropriate graphs
