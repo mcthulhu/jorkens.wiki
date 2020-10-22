@@ -13,7 +13,15 @@ note - this script allows Jorkens to use Stanford's Stanza lemmatizer to supplem
 
 `data = f.read()`
 
-`nlp = stanza.Pipeline(lang=digraph, verbose=False, processors='tokenize,mwt,pos,lemma')`
+nonmwt = ['ru', 'bg', 'da', 'en', 'hi', 'hr', 'id', 'ja', 'ko', 'la', 'nb', 'nl', 'ro', 'sl', 'sr', 'sv', 'ur', 'vi', 'zh-hans']
+
+if digraph in nonmwt:
+
+    nlp = stanza.Pipeline(lang=digraph, verbose=False, processors='tokenize,pos,lemma')
+
+else: 
+
+    nlp = stanza.Pipeline(lang=digraph, verbose=False, processors='tokenize,mwt,pos,lemma')
 
 `doc = nlp(data)`
 
