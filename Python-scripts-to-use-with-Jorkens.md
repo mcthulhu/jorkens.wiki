@@ -1,5 +1,5 @@
 ### stanza-lemmatizer.py
-note - this script allows Jorkens to use Stanford's Stanza lemmatizer to supplement or replace TreeTagger (Stanza supports more languages). To take advantage of this you will need to install the stanza module and download the language data for the languages you want to use, e.g. "import stanza" and then "stanza.download('es')." 
+note - this script allows Jorkens to use Stanford's Stanza lemmatizer to supplement or replace TreeTagger (Stanza supports more languages). To take advantage of this you will need to install stanza ("pip install stanza") and download the language data for the languages you want to use, e.g. "import stanza" and then "stanza.download('es')." 
 
 `import stanza, os, pathlib, sys`
 
