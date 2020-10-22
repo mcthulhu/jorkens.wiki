@@ -1,3 +1,25 @@
+### stanza-lemmatizer.py
+note - this script allows Jorkens to use Stanford's Stanza lemmatizer to supplement or replace TreeTagger (Stanza supports more languages). To take advantage of this you will need to install the stanza module and download the language data for the languages you want to use, e.g. "import stanza" and then "stanza.download('es')." 
+
+`import stanza, os, pathlib, sys`
+
+`from pathlib import Path`
+
+`digraph = str(sys.argv[1])`
+
+`home = Path.home()`
+
+`f = open(os.path.abspath(os.path.join(home, "Documents", "Jorkens", "tokens.txt")), "r")`
+
+`data = f.read()`
+
+`nlp = stanza.Pipeline(lang=digraph, verbose=False, processors='tokenize,mwt,pos,lemma')`
+
+`doc = nlp(data)`
+
+`print(*[f'{word.text}\t{word.lemma}' for sent in doc.sentences for word in sent.words if word.text != word.lemma], sep='\n')`
+
+
 ### multi-rake.py
 
 note - multi-rake is a Python module to extract key phrases from text; in this example, the language is hardcoded to 'es' and the number of results to be returned is set at 50
