@@ -13,7 +13,7 @@ note - this script allows Jorkens to use Stanford's Stanza lemmatizer to supplem
 
 `data = f.read()`
 
-nonmwt = ['ru', 'bg', 'da', 'en', 'hi', 'hr', 'id', 'ja', 'ko', 'la', 'nb', 'nl', 'ro', 'sl', 'sr', 'sv', 'ur', 'vi', 'zh-hans']
+nonmwt = ['ru', 'bg', 'da', 'en', 'hi', 'hr', 'hu', 'id', 'ja', 'ko', 'la', 'nb', 'nl', 'ro', 'sl', 'sr', 'sv', 'ur', 'vi', 'zh-hans']
 
 if digraph in nonmwt:
 
