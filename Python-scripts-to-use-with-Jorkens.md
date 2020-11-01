@@ -1,5 +1,7 @@
+Jorkens exposes three or four plain text files that can be used by Python scripts: bookText.txt, chapterText.txt, and tokens.txt, which should list the current tokens/words in the current chapter, one per line. If text has been selected, you'll also see selection.txt. 
+
 ### stanza-lemmatizer.py
-note - this script allows Jorkens to use Stanford's Stanza lemmatizer to supplement or replace TreeTagger (Stanza supports more languages). To take advantage of this you will need to install stanza ("pip install stanza") and then in Python download the language data for the languages you want to use, e.g. "import stanza" and then "stanza.download('es')." 
+note - this script, which should be placed in the Documents/Jorkens/Python folder, allows Jorkens to use Stanford's Stanza lemmatizer to supplement or replace TreeTagger (Stanza supports more languages). To take advantage of this you will need to install stanza ("pip install stanza") and then in Python download the language data for the languages you want to use, e.g. "import stanza" and then "stanza.download('es')." 
 
 `import stanza, os, pathlib, sys`
 
