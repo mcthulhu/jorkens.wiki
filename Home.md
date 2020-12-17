@@ -8,7 +8,6 @@ Welcome to the Jorkens wiki!
 * add an option to export the translation memory
 * allow filtering search results and the library view with tags
 * add a tool bar with icons, and add a lot more keyboard shortcuts
-* adding a clock timer to measure time spent reading
 * need to find a better way to track each book's current reading location, especially when switching books; a database might be more scalable than localStorage
 
 
