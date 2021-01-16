@@ -2,6 +2,7 @@ Welcome to the Jorkens wiki!
 
 # Current issues to work on
 
+* importing many more dictionary formats, including Yomichan and Kobo dictionaries
 * handling extremely large data sets as a single file is problematic; Jorkens should use SAX for parsing large XML files
 * concordance search results are currently limited to 100, because of memory issues with retrieving and loading very large numbers of results at once; Jorkens should do some sort of lazy loading or use offsets to bring in additional portions of the database results
 * add a tabular edit view for the glossary/dictionary and translation memory databases
