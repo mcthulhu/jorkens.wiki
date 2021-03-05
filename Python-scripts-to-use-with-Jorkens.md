@@ -4,7 +4,7 @@ Jorkens exposes three or four plain text files that can be used by Python script
 
 [multi-rake.py](files/multi-rake.py "Python RAKE key phrase extraction script") is a Python script to extract key phrases from text; in this example, the language is hardcoded to 'es' and the number of results to be returned is set at 50. You can edit the script to suit your needs.
 
-[stanza-syntactic-dependency-parsing.py](files/stanza-syntactic-dependency-parsing.py "Python script to show syntactic dependencies" is a Python script to show the syntactic relationship among parts of a sentence. 
+[stanza-syntactic-dependency-parsing.py](files/stanza-syntactic-dependency-parsing.py "Python script to show syntactic dependencies") is a Python script to show the syntactic relationship among parts of a sentence. 
 
 
 
