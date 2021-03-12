@@ -2,13 +2,13 @@ Welcome to the Jorkens wiki!
 
 # Current issues to work on
 
-* importing many more dictionary formats, including Yomichan and Kobo dictionaries
+* importing many more dictionary formats (Yomichan and Kobo dictionaries are done now)
 * handling extremely large data sets as a single file is problematic; Jorkens should use SAX for parsing large XML files
 * concordance search results are currently limited to 100, because of memory issues with retrieving and loading very large numbers of results at once; Jorkens should do some sort of lazy loading or use offsets to bring in additional portions of the database results
-* add a tabular edit view for the glossary/dictionary and translation memory databases
+* add a delete button for the glossary/dictionary and translation memory database editors
 * add an option to export the translation memory
 * allow filtering search results and the library view with tags
-* add a tool bar with icons, and add a lot more keyboard shortcuts
+* add a lot more keyboard shortcuts
 * need to find a better way to track each book's current reading location, especially when switching books; a database might be more scalable than localStorage
 
 
@@ -24,7 +24,7 @@ Welcome to the Jorkens wiki!
  * A good source for translation memory (TMX) files to import into Jorkens to support concordance searches is OPUS at http://opus.nlpl.eu/index.php. It has downloadable TMX files for many language pairs from publicly available sources, including UN and EU documents, Global Voices, and movie subtitles. https://farkastranslations.com/bilingual_books.php has a number of classic literary works in multiple languages, in a format that can be converted into TMX files fairly easily. 
 * Jorkens can accept reversed TMX files as well, e.g., if the user's native language is set to "en," then de-en.tmx and en-de.tmx should be imported the same way regardless of direction. 
 
-* Until there are built-in options to edit the data, a SQLite editor like DB Browser can be used to edit database records; the database can be found in My Documents\Jorkens\db.
+* in addition to the built-in options to edit the data, a SQLite editor like DB Browser can be used to edit database records; the database can be found in My Documents\Jorkens\db.
 
 * Jorkens expects to find Python scripts in My Documents\Jorkens\Python. The Python executable path is currently hard-coded as C:\Python38\python.exe for Windows, and /usr/bin/python3 for Linux. Python scripts can load the currentChapter.txt or bookText.txt file as the data to analyze (using NLTK or other packages). 
 
@@ -35,7 +35,7 @@ Welcome to the Jorkens wiki!
 * Highlights and annotations are now working; see Tools/Mark passage. These highlights should be restored the next time the same book is loaded. Click on a highlight to see the text of an attached note. For the time being, only yellow highlights are enabled. The database entries containing saved passages will later be used as bookmarks. 
 * Jorkens now supports additional ebook formats, by converting them to .epub first and then opening them. This requires that Calibre and its ebook-convert.exe tool are installed. 
 
-* An audio player using wavesurfer.js has been added to support listening to audiobooks from local audio files while reading. The audio formats used in the file picker are .mp3, .wav, and .ogg. 
+* An audio player using wavesurfer.js has been added to support listening to audiobooks from local audio files while reading. The audio formats recognized by the file picker are .mp3, .wav, and .ogg. 
 
 # Future goals and planned features (this list will probably grow)
 
